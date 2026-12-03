@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="asn_motion_short">150</integer>
+    <integer name="asn_motion_standard">300</integer>
+</resources>
